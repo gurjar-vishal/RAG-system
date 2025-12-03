@@ -1,0 +1,8 @@
+pypdf
+sentence-transformers
+faiss-cpu
+python-docx
+beautifulsoup4
+requests
+google-genai
+streamlit
